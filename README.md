@@ -35,7 +35,8 @@ gbafix gameblast_advance.gba -t"GAMEBLAST" -c"GBLA" -m"00" -r0
 * B: Clear all cells (leaves custom piece disabled if saved empty)
 * Start: Save to SRAM and return to Main Menu
 
-## How It Works## Game Rules & Scoring
+## How It Works
+## Game Rules & Scoring
 
 * 8×8 Grid & 3-Piece Tray: Each round deals 3 polyominoes from a pool of 21 standard shapes (plus 1 user-drawn shape if enabled). All 3 pieces must be placed before a new set is dealt.
 * Line Clears: Filling any complete row or column clears it simultaneously.
